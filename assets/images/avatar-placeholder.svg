@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <title>Placeholder profile picture</title>
+  <rect x="1" y="1" width="118" height="118" fill="white" stroke="black"/>
+  <circle cx="60" cy="46" r="20" fill="none" stroke="black"/>
+  <path d="M24 104c4-24 18-34 36-34s32 10 36 34" fill="none" stroke="black"/>
+</svg>
