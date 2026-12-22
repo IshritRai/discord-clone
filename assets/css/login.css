@@ -29,3 +29,8 @@ h1 {
 .login-box button {
   padding: 8px;
 }
+
+/* Keep the box inside narrow screens. */
+.login-box {
+  max-width: calc(100% - 32px);
+}

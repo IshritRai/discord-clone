@@ -69,3 +69,17 @@ Branch: `feature/exp3-connect-form`
 | 8. Submit and Reset | Buttons and [thanks.html](../pages/thanks.html) | `d0761e6`, `fa5ddad` |
 
 Screenshot: [exp3-connect-form.png](screenshots/exp3-connect-form.png) (`9061ba0`)
+
+## Experiment 4: responsive layout
+
+Branch: `feature/exp4-responsive`
+
+| Manual instruction | Where | Commits |
+| --- | --- | --- |
+| 1 to 3. Desktop, tablet and mobile with media queries | Breakpoints at 1024px and 640px | `3b0ec6f`, `aa4832d`, `09334c4`, `83a5d34` |
+| 4. Navigation menus | Menus become wrapping rows | `dc6e1eb`, `83a5d34` |
+| 5. Sections, sidebars, images and forms | Stacked sections, shrinking images, labels above fields | `b69a14c`, `d804824`, `b1b7802` |
+| 6. Flexbox or grid | Grid areas on the profile, flexbox on the chat | `3b0ec6f`, `83a5d34` |
+| 7 and 8. No overflow, tested | All pages checked in Chromium from 320px to 1280px wide | `bb5ebc7` |
+
+Screenshots: [profile, mobile](screenshots/exp4-profile-mobile.png), [profile, tablet](screenshots/exp4-profile-tablet.png), [form, mobile](screenshots/exp4-connect-mobile.png), [chat, mobile](screenshots/exp4-chat-mobile.png)

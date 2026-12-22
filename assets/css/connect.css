@@ -60,3 +60,30 @@
   display: flex;
   gap: 16px;
 }
+
+/* Mobile: labels sit above their fields. */
+@media (max-width: 640px) {
+  .page {
+    padding: 16px;
+  }
+
+  .header {
+    flex-wrap: wrap;
+    gap: 12px 24px;
+  }
+
+  .header-links {
+    flex-wrap: wrap;
+    gap: 8px 24px;
+  }
+
+  .header-links a {
+    display: inline-block;
+    padding: 8px 0;
+  }
+
+  .field {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+}

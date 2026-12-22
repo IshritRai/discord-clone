@@ -23,7 +23,7 @@ Open `index.html` in a browser. No installation is needed.
 | 1 | Personal website with HTML and basic CSS | Complete |
 | 2 | Semantic HTML | Complete |
 | 3 | HTML form | Complete |
-| 4 | Responsive design | Planned |
+| 4 | Responsive design | Complete |
 | 5 | Dashboard with Flexbox and Grid | Planned |
 
 The commits for each experiment are listed in [docs/progress.md](docs/progress.md).

@@ -112,3 +112,45 @@ p {
   padding: 16px;
   border: 1px solid black;
 }
+
+/* Tablet: narrower sidebars leave more room for messages. */
+@media (max-width: 1024px) {
+  .channel-list {
+    width: 180px;
+  }
+
+  .member-list {
+    width: 140px;
+  }
+
+  .chat-area {
+    min-width: 0;
+  }
+}
+
+/* Mobile: one column, with the server list as a row. */
+@media (max-width: 640px) {
+  body {
+    flex-direction: column;
+    height: auto;
+    min-height: 100%;
+  }
+
+  .server-list,
+  .channel-list,
+  .member-list {
+    width: 100%;
+  }
+
+  .server-list ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+  }
+
+  .server-list a,
+  .channels a {
+    display: inline-block;
+    padding: 4px 0;
+  }
+}
