@@ -36,3 +36,27 @@
 .footer {
   grid-area: footer;
 }
+
+.header,
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-links {
+  display: flex;
+  gap: 24px;
+}
+
+.spaces {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.profile {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
