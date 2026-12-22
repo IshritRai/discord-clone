@@ -1,19 +1,43 @@
 # Hubbub
 
-A personal website built with plain HTML and CSS for the Front End Lab. The layout is inspired by Discord.
+A personal hub that brings a profile, project dashboard, chat page and contact form together in one website. It is built with plain HTML and CSS for the Front End Lab, with a layout inspired by Discord.
+
+![Profile page](docs/screenshots/final-profile.png)
 
 ## Getting started
 
+```bash
+git clone https://github.com/IshritRai/discord-clone.git
+```
+
 Open `index.html` in a browser. No installation is needed.
+
+## Pages
+
+| Page | Purpose |
+| --- | --- |
+| Profile | Introduction, posts, interests and links |
+| Dashboard | Statistics, projects, activity and notifications |
+| Chat | Channels with example conversations |
+| Connect | Contact form with validation |
+| Log in | Leads to the dashboard |
+
+The site has no server, so the chat, login and form do not store or send anything.
 
 ## Structure
 
 ```text
 .
-├── index.html      Profile page
-├── pages/          Dashboard, chat, connect and login pages
-├── assets/         Stylesheets and images
-└── docs/           Wireframes, screenshots and progress
+├── index.html          Profile page
+├── pages/              Dashboard, chat, connect, login and thank you pages
+├── assets/
+│   ├── css/
+│   │   ├── base.css        Colours, type and defaults
+│   │   ├── layout.css      Frame shared by every page
+│   │   ├── components.css  Cards, buttons and fields
+│   │   └── ...             One file per page
+│   └── images/
+└── docs/               Wireframe, screenshots and progress
 ```
 
 ## Experiments
@@ -26,4 +50,4 @@ Open `index.html` in a browser. No installation is needed.
 | 4 | Responsive design | Complete |
 | 5 | Dashboard with Flexbox and Grid | Complete |
 
-The commits for each experiment are listed in [docs/progress.md](docs/progress.md).
+Experiments 1 to 5 use CSS for layout only. That version is kept under the [`lab-experiments`](https://github.com/IshritRai/discord-clone/tree/lab-experiments) tag, and the visual design was added afterwards. The commits for each experiment are listed in [docs/progress.md](docs/progress.md).
