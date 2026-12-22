@@ -87,3 +87,7 @@
     gap: 8px;
   }
 }
+
+.page h2 + p {
+  margin-top: 8px;
+}
