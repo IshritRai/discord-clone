@@ -112,3 +112,18 @@ p {
   padding: 16px;
   border: 1px solid black;
 }
+
+/* Tablet: narrower sidebars leave more room for messages. */
+@media (max-width: 1024px) {
+  .channel-list {
+    width: 180px;
+  }
+
+  .member-list {
+    width: 140px;
+  }
+
+  .chat-area {
+    min-width: 0;
+  }
+}
