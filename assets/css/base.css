@@ -1,3 +1,18 @@
+/* Design tokens and defaults shared by every page. */
+
+:root {
+  --paper: #f3f5f0;
+  --surface: #ffffff;
+  --line: #d5dcd3;
+  --ink: #1c2b29;
+  --muted: #55645f;
+  --pine: #143d3a;
+  --pine-soft: #dfeae3;
+  --link: #0b6259;
+  --marigold: #f2b84b;
+  --radius: 10px;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -8,7 +23,55 @@ body {
   margin: 0;
 }
 
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+dl,
+dd {
+  margin: 0;
+}
+
+h1 {
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.125rem;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: var(--link);
+}
+
 img {
   max-width: 100%;
   height: auto;
+}
+
+time {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+:focus-visible {
+  outline: 3px solid var(--marigold);
+  outline-offset: 2px;
 }
