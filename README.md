@@ -1,0 +1,29 @@
+# Hubbub
+
+A personal website built with plain HTML and CSS for the Front End Lab. The layout is inspired by Discord.
+
+## Getting started
+
+Open `index.html` in a browser. No installation is needed.
+
+## Structure
+
+```text
+.
+├── index.html      Profile page
+├── pages/          Chat and login pages
+├── assets/         Stylesheets and images
+└── docs/           Wireframes, screenshots and progress
+```
+
+## Experiments
+
+| # | Experiment | Status |
+| --- | --- | --- |
+| 1 | Personal website with HTML and basic CSS | Complete |
+| 2 | Semantic HTML | Planned |
+| 3 | HTML form | Planned |
+| 4 | Responsive design | Planned |
+| 5 | Dashboard with Flexbox and Grid | Planned |
+
+The commits for each experiment are listed in [docs/progress.md](docs/progress.md).
