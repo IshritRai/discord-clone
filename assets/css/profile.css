@@ -1,0 +1,38 @@
+/* Experiment 1: layout and spacing only, no decorative styling. */
+
+.page {
+  display: grid;
+  grid-template-columns: 80px 200px 1fr 220px;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header  header  header"
+    "spaces sidebar content panel"
+    "footer footer  footer  footer";
+  gap: 24px;
+  min-height: 100%;
+  padding: 16px 24px;
+}
+
+.header {
+  grid-area: header;
+}
+
+.spaces {
+  grid-area: spaces;
+}
+
+.sidebar {
+  grid-area: sidebar;
+}
+
+.content {
+  grid-area: content;
+}
+
+.side-panel {
+  grid-area: panel;
+}
+
+.footer {
+  grid-area: footer;
+}
