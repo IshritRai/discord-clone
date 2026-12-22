@@ -5,89 +5,101 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard - Hubbub</title>
     <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
     <link rel="stylesheet" href="../assets/css/dashboard.css">
   </head>
   <body>
-    <div class="page">
-      <header class="header">
-        <h1>Hubbub</h1>
-        <nav class="header-links" aria-label="Pages">
-          <a href="../index.html">Profile</a>
-          <a href="dashboard.html">Dashboard</a>
-          <a href="chat.html">Chat</a>
-          <a href="connect.html">Connect</a>
-          <a href="login.html">Log in</a>
-        </nav>
+    <div class="app app--two">
+      <header class="topbar">
+        <a class="brand" href="../index.html">Hubbub</a>
+        <p>Ishrit Rai's personal hub</p>
       </header>
+
+      <nav class="rail" aria-label="Pages">
+        <ul>
+          <li><a href="../index.html">Profile</a></li>
+          <li><a href="dashboard.html" aria-current="page">Dashboard</a></li>
+          <li><a href="chat.html">Chat</a></li>
+          <li><a href="connect.html">Connect</a></li>
+          <li><a href="login.html">Log in</a></li>
+        </ul>
+      </nav>
 
       <nav class="sidebar" aria-label="Dashboard sections">
         <h2>Sections</h2>
         <ul>
           <li><a href="#statistics">Statistics</a></li>
           <li><a href="#summary">Profile summary</a></li>
+          <li><a href="#projects">Projects</a></li>
           <li><a href="#activity">Activity</a></li>
           <li><a href="#notifications">Notifications</a></li>
-          <li><a href="#projects">Projects</a></li>
         </ul>
       </nav>
 
       <main class="content">
-        <h2>Dashboard</h2>
+        <header>
+          <h1>Dashboard</h1>
+          <p class="intro">Projects, recent activity and what needs attention.</p>
+        </header>
 
-        <section id="statistics" aria-labelledby="statistics-heading">
-          <h3 id="statistics-heading">Statistics</h3>
+        <section id="statistics" aria-label="Statistics">
           <dl class="stats">
-            <div class="stat">
-              <dt>Posts</dt>
-              <dd>2</dd>
-            </div>
-            <div class="stat">
+            <div class="card stat">
               <dt>Projects</dt>
               <dd>2</dd>
             </div>
-            <div class="stat">
-              <dt>Messages</dt>
-              <dd>3</dd>
+            <div class="card stat">
+              <dt>Posts</dt>
+              <dd>2</dd>
             </div>
-            <div class="stat">
+            <div class="card stat">
               <dt>Experiments</dt>
               <dd>5</dd>
+            </div>
+            <div class="card stat">
+              <dt>Messages</dt>
+              <dd>7</dd>
             </div>
           </dl>
         </section>
 
         <div class="cards">
           <section class="card" id="summary" aria-labelledby="summary-heading">
-            <h3 id="summary-heading">Profile summary</h3>
+            <h2 id="summary-heading">Profile summary</h2>
             <div class="summary">
-              <img src="../assets/images/avatar.jpg" alt="Ishrit Rai" width="64" height="64">
+              <img class="photo" src="../assets/images/avatar.jpg" alt="Ishrit Rai" width="64" height="64">
               <div>
-                <p>Ishrit Rai</p>
-                <p>Front End Lab student</p>
+                <p><strong>Ishrit Rai</strong></p>
+                <p class="intro">Front End Lab student</p>
                 <p><a href="../index.html">View profile</a></p>
               </div>
             </div>
           </section>
+
+          <section class="card" id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+            <ul class="rows">
+              <li><a href="https://github.com/IshritRai/StochastiQ">StochastiQ</a> <span>Complete</span></li>
+              <li><a href="https://github.com/IshritRai/delta-cure">delta-cure</a> <span>In progress</span></li>
+            </ul>
+          </section>
+
           <section class="card" id="activity" aria-labelledby="activity-heading">
-            <h3 id="activity-heading">Activity overview</h3>
+            <h2 id="activity-heading">Activity overview</h2>
             <ul class="rows">
               <li><span>Published a post about delta-cure</span> <time datetime="2026-12-22">22 December</time></li>
               <li><span>Added the dashboard</span> <time datetime="2026-12-22">22 December</time></li>
               <li><span>Added the contact form</span> <time datetime="2026-12-22">22 December</time></li>
             </ul>
           </section>
+
           <section class="card" id="notifications" aria-labelledby="notifications-heading">
-            <h3 id="notifications-heading">Notifications</h3>
+            <h2 id="notifications-heading">Notifications</h2>
             <ul class="rows">
-              <li><span>3 messages in # general</span> <a href="chat.html">Open chat</a></li>
+              <li><span>3 messages in # general</span> <a href="chat.html#general">Open chat</a></li>
+              <li><span>2 messages in # homework</span> <a href="chat.html#homework">Open chat</a></li>
               <li><span>The contact form is open</span> <a href="connect.html">Open form</a></li>
-            </ul>
-          </section>
-          <section class="card" id="projects" aria-labelledby="projects-heading">
-            <h3 id="projects-heading">Projects</h3>
-            <ul class="rows">
-              <li><a href="https://github.com/IshritRai/StochastiQ">StochastiQ</a> <span>Complete</span></li>
-              <li><a href="https://github.com/IshritRai/delta-cure">delta-cure</a> <span>In progress</span></li>
             </ul>
           </section>
         </div>
@@ -95,7 +107,7 @@
 
       <footer class="footer">
         <p>Front End Lab project</p>
-        <a href="../index.html">Back to profile</a>
+        <a href="https://github.com/IshritRai/discord-clone">Source code</a>
       </footer>
     </div>
   </body>
