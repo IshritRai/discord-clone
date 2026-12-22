@@ -112,3 +112,27 @@
   justify-content: space-between;
   gap: 16px;
 }
+
+/* Tablet: the sidebar becomes a row and statistics wrap to two columns. */
+@media (max-width: 1024px) {
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "header"
+      "sidebar"
+      "content"
+      "footer";
+  }
+
+  .sidebar ul {
+    flex-flow: row wrap;
+    gap: 8px 24px;
+    padding: 0;
+    list-style: none;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
