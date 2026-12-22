@@ -24,7 +24,27 @@
           <p>Tell me a little about yourself. Fields marked (required) must be filled in.</p>
 
           <form class="connect-form" action="thanks.html" method="post">
-            <!-- personal -->
+            <fieldset>
+              <legend>Personal details</legend>
+
+              <div class="field">
+                <label for="full-name">Full name (required)</label>
+                <input type="text" id="full-name" name="full-name" autocomplete="name" required>
+              </div>
+
+              <div class="field">
+                <label for="birth-date">Date of birth</label>
+                <input type="date" id="birth-date" name="birth-date" autocomplete="bday">
+              </div>
+
+              <fieldset class="options">
+                <legend>Gender</legend>
+                <label><input type="radio" name="gender" value="female"> Female</label>
+                <label><input type="radio" name="gender" value="male"> Male</label>
+                <label><input type="radio" name="gender" value="other"> Other</label>
+                <label><input type="radio" name="gender" value="undisclosed"> Prefer not to say</label>
+              </fieldset>
+            </fieldset>
             <!-- contact -->
             <!-- academic -->
             <!-- interests -->
