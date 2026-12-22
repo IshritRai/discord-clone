@@ -31,3 +31,21 @@ Branch: `feature/exp1-profile-page`
 | 7. Screenshot | [exp1-profile-page.png](screenshots/exp1-profile-page.png) | `1d231ed` |
 
 Project structure was tidied on the same branch: `9ad60df`, `7c1be23`, `4424c3c`, `84042bd`.
+
+## Experiment 2: semantic HTML
+
+Branch: `feature/exp2-semantic-html`
+
+| Before | After | Commit |
+| --- | --- | --- |
+| `div.header`, `div.header-links` | `header`, `nav` | `1e094d4` |
+| `div.spaces`, `div.sidebar` | `nav` | `23b90ae` |
+| `div.content`, `div.profile`, `div.posts` | `main`, `section` | `fe957fa` |
+| `div.post` | `article` | `02aabcc` |
+| Plain text dates | `time` | `dbe6f36` |
+| `div.side-panel` and its groups | `aside`, `section` | `7f486d3` |
+| `div.footer` | `footer` | `732935a` |
+
+Two `div` elements remain. They only group content for grid and flexbox, so no semantic element fits them.
+
+The existing layout rules are unchanged. Screenshot: [exp2-semantic-html.png](screenshots/exp2-semantic-html.png) (`554fa90`).

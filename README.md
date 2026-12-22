@@ -21,7 +21,7 @@ Open `index.html` in a browser. No installation is needed.
 | # | Experiment | Status |
 | --- | --- | --- |
 | 1 | Personal website with HTML and basic CSS | Complete |
-| 2 | Semantic HTML | Planned |
+| 2 | Semantic HTML | Complete |
 | 3 | HTML form | Planned |
 | 4 | Responsive design | Planned |
 | 5 | Dashboard with Flexbox and Grid | Planned |
