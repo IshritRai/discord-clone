@@ -172,6 +172,10 @@
       "rail   footer";
   }
 
+  .rail a {
+    padding: 10px 4px;
+  }
+
   .side-panel {
     flex-direction: row;
     align-items: flex-start;
