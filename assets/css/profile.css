@@ -120,3 +120,28 @@
     gap: 48px;
   }
 }
+
+/* Mobile: one column. */
+@media (max-width: 640px) {
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas:
+      "header"
+      "spaces"
+      "sidebar"
+      "content"
+      "panel"
+      "footer";
+    padding: 16px;
+  }
+
+  .profile {
+    flex-direction: column;
+  }
+
+  .side-panel {
+    flex-wrap: wrap;
+    gap: 24px 48px;
+  }
+}
