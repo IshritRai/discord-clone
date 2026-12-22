@@ -1,0 +1,31 @@
+body {
+  display: flex;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.login-page {
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  width: 320px;
+  padding: 24px;
+  border: 1px solid black;
+}
+
+.login-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.login-box input,
+.login-box button {
+  padding: 8px;
+}
