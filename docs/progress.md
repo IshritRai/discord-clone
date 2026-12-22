@@ -99,3 +99,7 @@ Branch: `feature/exp5-dashboard`
 | 7. Responsive | Breakpoints at 1024px and 640px | `412ad2b`, `29156f3` |
 
 Screenshots: [desktop](screenshots/exp5-dashboard-desktop.png), [tablet](screenshots/exp5-dashboard-tablet.png), [mobile](screenshots/exp5-dashboard-mobile.png) (`bb28015`)
+
+## Final version
+
+The profile and dashboard details were updated on `feature/profile-details`. Screenshots: [profile](screenshots/final-profile.png), [dashboard](screenshots/final-dashboard.png)
