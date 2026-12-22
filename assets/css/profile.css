@@ -60,3 +60,45 @@
   align-items: flex-start;
   gap: 24px;
 }
+
+.page h1,
+.page h2,
+.page h3,
+.page p {
+  margin: 0;
+}
+
+.page ul {
+  margin: 12px 0 0;
+  padding: 0 0 0 20px;
+}
+
+.page li {
+  padding: 4px 0;
+}
+
+.content,
+.side-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.profile p {
+  margin-top: 8px;
+}
+
+.posts {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.posts hr {
+  width: 100%;
+  margin: 0;
+}
+
+.post p {
+  margin-top: 8px;
+}
