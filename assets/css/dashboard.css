@@ -136,3 +136,26 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* Mobile: one card per row. */
+@media (max-width: 640px) {
+  .page {
+    padding: 16px;
+  }
+
+  .header,
+  .header-links {
+    flex-wrap: wrap;
+    gap: 8px 24px;
+  }
+
+  .header-links a,
+  .sidebar a {
+    display: inline-block;
+    padding: 8px 0;
+  }
+
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
