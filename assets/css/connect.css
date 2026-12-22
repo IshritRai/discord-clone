@@ -1,0 +1,28 @@
+/* Layout and spacing only, no decorative styling. */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px 24px;
+}
+
+.header,
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-links {
+  display: flex;
+  gap: 24px;
+}
+
+.page h1,
+.page h2,
+.page p {
+  margin: 0;
+}
