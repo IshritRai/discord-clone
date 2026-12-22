@@ -102,3 +102,21 @@
 .post p {
   margin-top: 8px;
 }
+
+/* Tablet: the side panel moves below the main content. */
+@media (max-width: 1024px) {
+  .page {
+    grid-template-columns: 64px 160px minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "header header  header"
+      "spaces sidebar content"
+      "spaces sidebar panel"
+      "footer footer  footer";
+  }
+
+  .side-panel {
+    flex-direction: row;
+    gap: 48px;
+  }
+}
