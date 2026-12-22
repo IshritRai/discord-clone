@@ -5,26 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profile - Hubbub</title>
     <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
     <link rel="stylesheet" href="assets/css/profile.css">
   </head>
   <body>
-    <div class="page">
-      <header class="header">
-        <h1>Hubbub</h1>
-        <nav class="header-links" aria-label="Pages">
-          <a href="index.html">Profile</a>
-          <a href="pages/dashboard.html">Dashboard</a>
-          <a href="pages/chat.html">Chat</a>
-          <a href="pages/connect.html">Connect</a>
-          <a href="pages/login.html">Log in</a>
-        </nav>
+    <div class="app">
+      <header class="topbar">
+        <a class="brand" href="index.html">Hubbub</a>
+        <p>Ishrit Rai's personal hub</p>
       </header>
 
-      <nav class="spaces" aria-label="Spaces">
-        <a href="index.html">Me</a>
-        <a href="#">Study</a>
-        <a href="#">Code</a>
-        <a href="#">Music</a>
+      <nav class="rail" aria-label="Pages">
+        <ul>
+          <li><a href="index.html" aria-current="page">Profile</a></li>
+          <li><a href="pages/dashboard.html">Dashboard</a></li>
+          <li><a href="pages/chat.html">Chat</a></li>
+          <li><a href="pages/connect.html">Connect</a></li>
+          <li><a href="pages/login.html">Log in</a></li>
+        </ul>
       </nav>
 
       <nav class="sidebar" aria-label="On this page">
@@ -38,14 +37,18 @@
       </nav>
 
       <main class="content">
-        <section class="profile" id="about" aria-labelledby="about-heading">
-          <img src="assets/images/avatar.jpg" alt="Ishrit Rai" width="120" height="120">
+        <section class="card profile" id="about" aria-labelledby="about-heading">
+          <img class="photo" src="assets/images/avatar.jpg" alt="Ishrit Rai" width="120" height="120">
           <div>
-            <h2 id="about-heading">Ishrit Rai</h2>
-            <p>Front End Lab student</p>
+            <h1 id="about-heading">Ishrit Rai</h1>
+            <p class="intro">Front End Lab student</p>
             <p>
-              This website is my Front End Lab project. It is built with plain HTML
-              and CSS, one experiment at a time.
+              This is my personal hub. Read what I am working on, see my projects
+              on the dashboard, or get in touch through the connect form.
+            </p>
+            <p class="profile-actions">
+              <a class="button" href="pages/connect.html">Connect with me</a>
+              <a class="button button--quiet" href="pages/dashboard.html">View dashboard</a>
             </p>
           </div>
         </section>
@@ -53,34 +56,39 @@
         <section class="posts" id="posts" aria-labelledby="posts-heading">
           <h2 id="posts-heading">Posts</h2>
 
-          <article class="post">
-            <h3>Building this website</h3>
-            <p><time datetime="2026-12-22">22 December 2026</time></p>
+          <article class="card">
+            <header>
+              <h3>Building this website</h3>
+              <time datetime="2026-12-22">22 December 2026</time>
+            </header>
             <p>
               I finished a five-part lab project: a profile page, semantic HTML, a
               contact form, a responsive layout and a dashboard. It uses only HTML and
               CSS.
             </p>
+            <p><a href="https://github.com/IshritRai/discord-clone">See the code</a></p>
           </article>
-          <hr>
 
-          <article class="post">
-            <h3>Project: delta-cure</h3>
-            <p><time datetime="2026-12-22">22 December 2026</time></p>
+          <article class="card">
+            <header>
+              <h3>Project: delta-cure</h3>
+              <time datetime="2026-12-22">22 December 2026</time>
+            </header>
             <p>
               I am designing a deletion service for machine learning pipelines. It
               covers the case where a deleted record also helped train the filter that
               chooses the training data. The design is written, and the main parts are
               still to be built.
             </p>
+            <p><a href="https://github.com/IshritRai/delta-cure">See the project</a></p>
           </article>
         </section>
       </main>
 
       <aside class="side-panel">
-        <section id="interests" aria-labelledby="interests-heading">
+        <section class="card" id="interests" aria-labelledby="interests-heading">
           <h2 id="interests-heading">Interests</h2>
-          <ul>
+          <ul class="tags">
             <li>Web development</li>
             <li>AI and machine learning</li>
             <li>Music</li>
@@ -88,7 +96,7 @@
           </ul>
         </section>
 
-        <section id="links" aria-labelledby="links-heading">
+        <section class="card" id="links" aria-labelledby="links-heading">
           <h2 id="links-heading">Find me on</h2>
           <ul>
             <li><a href="https://github.com/IshritRai">GitHub</a></li>
@@ -98,7 +106,7 @@
 
       <footer class="footer">
         <p>Front End Lab project</p>
-        <a href="#about">Back to top</a>
+        <a href="https://github.com/IshritRai/discord-clone">Source code</a>
       </footer>
     </div>
   </body>

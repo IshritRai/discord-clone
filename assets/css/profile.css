@@ -1,91 +1,22 @@
-/* Layout and spacing only, no decorative styling. */
-
-.page {
-  display: grid;
-  grid-template-columns: 80px 200px 1fr 220px;
-  grid-template-rows: auto 1fr auto;
-  grid-template-areas:
-    "header header  header  header"
-    "spaces sidebar content panel"
-    "footer footer  footer  footer";
-  gap: 24px;
-  min-height: 100%;
-  padding: 16px 24px;
-}
-
-.header {
-  grid-area: header;
-}
-
-.spaces {
-  grid-area: spaces;
-}
-
-.sidebar {
-  grid-area: sidebar;
-}
-
-.content {
-  grid-area: content;
-}
-
-.side-panel {
-  grid-area: panel;
-}
-
-.footer {
-  grid-area: footer;
-}
-
-.header,
-.footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.header-links {
-  display: flex;
-  gap: 24px;
-}
-
-.spaces {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
 .profile {
-  display: flex;
+  flex-direction: row;
   align-items: flex-start;
   gap: 24px;
 }
 
-.page h1,
-.page h2,
-.page h3,
-.page p {
-  margin: 0;
-}
-
-.page ul {
-  margin: 12px 0 0;
-  padding: 0 0 0 20px;
-}
-
-.page li {
-  padding: 4px 0;
-}
-
-.content,
-.side-panel {
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
-}
-
 .profile p {
   margin-top: 8px;
+}
+
+.profile .intro {
+  margin-top: 0;
+}
+
+.profile .profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
 }
 
 .posts {
@@ -94,82 +25,9 @@
   gap: 16px;
 }
 
-.posts hr {
-  width: 100%;
-  margin: 0;
-}
-
-.post p {
-  margin-top: 8px;
-}
-
-/* Tablet: the side panel moves below the main content. */
-@media (max-width: 1024px) {
-  .page {
-    grid-template-columns: 64px 160px minmax(0, 1fr);
-    grid-template-rows: auto auto 1fr auto;
-    grid-template-areas:
-      "header header  header"
-      "spaces sidebar content"
-      "spaces sidebar panel"
-      "footer footer  footer";
-  }
-
-  .side-panel {
-    flex-direction: row;
-    gap: 48px;
-  }
-}
-
-/* Mobile: one column. */
 @media (max-width: 640px) {
-  .page {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto;
-    grid-template-areas:
-      "header"
-      "spaces"
-      "sidebar"
-      "content"
-      "panel"
-      "footer";
-    padding: 16px;
-  }
-
   .profile {
     flex-direction: column;
-  }
-
-  .side-panel {
-    flex-wrap: wrap;
-    gap: 24px 48px;
-  }
-}
-
-/* Mobile: menus become wrapping rows. */
-@media (max-width: 640px) {
-  .header {
-    flex-wrap: wrap;
-    gap: 12px 24px;
-  }
-
-  .header-links,
-  .spaces,
-  .sidebar ul {
-    display: flex;
-    flex-flow: row wrap;
-    gap: 8px 24px;
-  }
-
-  .sidebar ul {
-    padding: 0;
-    list-style: none;
-  }
-
-  .header-links a,
-  .spaces a,
-  .sidebar a {
-    display: inline-block;
-    padding: 8px 0;
+    gap: 16px;
   }
 }
