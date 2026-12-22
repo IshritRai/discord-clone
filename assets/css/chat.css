@@ -127,3 +127,30 @@ p {
     min-width: 0;
   }
 }
+
+/* Mobile: one column, with the server list as a row. */
+@media (max-width: 640px) {
+  body {
+    flex-direction: column;
+    height: auto;
+    min-height: 100%;
+  }
+
+  .server-list,
+  .channel-list,
+  .member-list {
+    width: 100%;
+  }
+
+  .server-list ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+  }
+
+  .server-list a,
+  .channels a {
+    display: inline-block;
+    padding: 4px 0;
+  }
+}
