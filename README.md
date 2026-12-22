@@ -50,4 +50,4 @@ The site has no server, so the chat, login and form do not store or send anythin
 | 4 | Responsive design | Complete |
 | 5 | Dashboard with Flexbox and Grid | Complete |
 
-Experiments 1 to 5 use CSS for layout only. That version is kept under the [`lab-experiments`](https://github.com/IshritRai/discord-clone/tree/lab-experiments) tag, and the visual design was added afterwards. The commits for each experiment are listed in [docs/progress.md](docs/progress.md).
+Experiments 1 to 5 use CSS for layout only. That version is kept at commit [`77c0e05`](https://github.com/IshritRai/discord-clone/tree/77c0e053499d142df15c451df5dee33732bb6313), and the visual design was added afterwards. The commits for each experiment are listed in [docs/progress.md](docs/progress.md).

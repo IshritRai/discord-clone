@@ -1,6 +1,6 @@
 # Progress against the lab manual
 
-Experiments 1 to 5 describe the code as it was at each stage, available under the [`lab-experiments`](https://github.com/IshritRai/discord-clone/tree/lab-experiments) tag.
+Experiments 1 to 5 describe the code as it was at each stage, available at commit [`77c0e05`](https://github.com/IshritRai/discord-clone/tree/77c0e053499d142df15c451df5dee33732bb6313).
 
 ## Groundwork (October 2026)
 
@@ -104,7 +104,7 @@ Screenshots: [desktop](screenshots/exp5-dashboard-desktop.png), [tablet](screens
 
 ## Final version
 
-The version submitted for Experiments 1 to 5, with layout-only CSS, is tagged [`lab-experiments`](https://github.com/IshritRai/discord-clone/tree/lab-experiments).
+The version submitted for Experiments 1 to 5, with layout-only CSS, is commit [`77c0e05`](https://github.com/IshritRai/discord-clone/tree/77c0e053499d142df15c451df5dee33732bb6313).
 
 The visual design was added afterwards on `feature/site-design`. Every page now shares one frame, and the profile, dashboard, chat and form link to each other.
 
