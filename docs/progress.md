@@ -102,4 +102,4 @@ Screenshots: [desktop](screenshots/exp5-dashboard-desktop.png), [tablet](screens
 
 ## Final version
 
-The profile and dashboard details were updated on `feature/profile-details`. Screenshots: [profile](screenshots/final-profile.png), [dashboard](screenshots/final-dashboard.png)
+Real profile content was added on `feature/profile-details`, `feature/profile-content` and `feature/profile-posts`. Screenshots: [profile](screenshots/final-profile.png), [dashboard](screenshots/final-dashboard.png)
