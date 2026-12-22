@@ -5,146 +5,164 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Connect With Me - Hubbub</title>
     <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
     <link rel="stylesheet" href="../assets/css/connect.css">
   </head>
   <body>
-    <div class="page">
-      <header class="header">
-        <h1>Hubbub</h1>
-        <nav class="header-links" aria-label="Pages">
-          <a href="../index.html">Profile</a>
-          <a href="dashboard.html">Dashboard</a>
-          <a href="chat.html">Chat</a>
-          <a href="connect.html">Connect</a>
-          <a href="login.html">Log in</a>
-        </nav>
+    <div class="app app--two">
+      <header class="topbar">
+        <a class="brand" href="../index.html">Hubbub</a>
+        <p>Ishrit Rai's personal hub</p>
       </header>
 
-      <main>
-        <section aria-labelledby="connect-heading">
-          <h2 id="connect-heading">Connect With Me</h2>
-          <p>Tell me a little about yourself. Fields marked (required) must be filled in.</p>
+      <nav class="rail" aria-label="Pages">
+        <ul>
+          <li><a href="../index.html">Profile</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="chat.html">Chat</a></li>
+          <li><a href="connect.html" aria-current="page">Connect</a></li>
+          <li><a href="login.html">Log in</a></li>
+        </ul>
+      </nav>
 
-          <form class="connect-form" action="thanks.html" method="post">
-            <fieldset>
-              <legend>Personal details</legend>
+      <nav class="sidebar" aria-label="Form sections">
+        <h2>Form sections</h2>
+        <ul>
+          <li><a href="#personal">Personal</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#academic">Academic</a></li>
+          <li><a href="#interests">Interests</a></li>
+          <li><a href="#purpose-section">Purpose</a></li>
+          <li><a href="#additional">Message</a></li>
+        </ul>
+      </nav>
 
-              <div class="field">
-                <label for="full-name">Full name (required)</label>
-                <input type="text" id="full-name" name="full-name" autocomplete="name" required>
-              </div>
+      <main class="content">
+        <header>
+          <h1>Connect With Me</h1>
+          <p class="intro">Tell me a little about yourself. Fields marked (required) must be filled in.</p>
+        </header>
 
-              <div class="field">
-                <label for="birth-date">Date of birth</label>
-                <input type="date" id="birth-date" name="birth-date" autocomplete="bday">
-              </div>
+        <form class="connect-form" action="thanks.html" method="post">
+          <fieldset class="card" id="personal">
+            <legend>Personal details</legend>
 
-              <fieldset class="options">
-                <legend>Gender</legend>
-                <label><input type="radio" name="gender" value="female"> Female</label>
-                <label><input type="radio" name="gender" value="male"> Male</label>
-                <label><input type="radio" name="gender" value="other"> Other</label>
-                <label><input type="radio" name="gender" value="undisclosed"> Prefer not to say</label>
-              </fieldset>
-            </fieldset>
-            <fieldset>
-              <legend>Contact information</legend>
-
-              <div class="field">
-                <label for="email">Email address (required)</label>
-                <input type="email" id="email" name="email" autocomplete="email" required>
-              </div>
-
-              <div class="field">
-                <label for="phone">Phone number</label>
-                <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9 +]{7,20}" title="7 to 20 digits, spaces or +">
-              </div>
-
-              <div class="field">
-                <label for="address">Address</label>
-                <textarea id="address" name="address" rows="3" autocomplete="street-address"></textarea>
-              </div>
-
-              <div class="field">
-                <label for="city">City</label>
-                <input type="text" id="city" name="city" autocomplete="address-level2">
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Professional or academic details</legend>
-
-              <div class="field">
-                <label for="institution">Institution or organization</label>
-                <input type="text" id="institution" name="institution" autocomplete="organization">
-              </div>
-
-              <div class="field">
-                <label for="designation">Designation</label>
-                <input type="text" id="designation" name="designation" autocomplete="organization-title">
-              </div>
-
-              <div class="field">
-                <label for="study-area">Area of study</label>
-                <select id="study-area" name="study-area">
-                  <option value="">Choose one</option>
-                  <option value="computer-science">Computer science</option>
-                  <option value="engineering">Engineering</option>
-                  <option value="business">Business</option>
-                  <option value="arts">Arts and humanities</option>
-                  <option value="other">Other</option>
-                </select>
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Interests</legend>
-
-              <fieldset class="options">
-                <legend>Areas of interest</legend>
-                <label><input type="checkbox" name="interests" value="technology"> Technology</label>
-                <label><input type="checkbox" name="interests" value="sports"> Sports</label>
-                <label><input type="checkbox" name="interests" value="music"> Music</label>
-                <label><input type="checkbox" name="interests" value="travel"> Travel</label>
-              </fieldset>
-
-              <div class="field">
-                <label for="skills">Skills</label>
-                <input type="text" id="skills" name="skills">
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Purpose of contact</legend>
-
-              <div class="field">
-                <label for="purpose">Reason (required)</label>
-                <select id="purpose" name="purpose" required>
-                  <option value="">Choose one</option>
-                  <option value="collaboration">Collaboration</option>
-                  <option value="project">Project discussion</option>
-                  <option value="networking">Networking</option>
-                  <option value="general">General enquiry</option>
-                </select>
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Additional information</legend>
-
-              <div class="field">
-                <label for="message">Message or introduction</label>
-                <textarea id="message" name="message" rows="5"></textarea>
-              </div>
-            </fieldset>
-
-            <div class="actions">
-              <button type="submit">Submit</button>
-              <button type="reset">Reset</button>
+            <div class="field">
+              <label for="full-name">Full name (required)</label>
+              <input type="text" id="full-name" name="full-name" autocomplete="name" required>
             </div>
-          </form>
-        </section>
+
+            <div class="field">
+              <label for="birth-date">Date of birth</label>
+              <input type="date" id="birth-date" name="birth-date" autocomplete="bday">
+            </div>
+
+            <fieldset class="options">
+              <legend>Gender</legend>
+              <label><input type="radio" name="gender" value="female"> Female</label>
+              <label><input type="radio" name="gender" value="male"> Male</label>
+              <label><input type="radio" name="gender" value="other"> Other</label>
+              <label><input type="radio" name="gender" value="undisclosed"> Prefer not to say</label>
+            </fieldset>
+          </fieldset>
+          <fieldset class="card" id="contact">
+            <legend>Contact information</legend>
+
+            <div class="field">
+              <label for="email">Email address (required)</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9 +]{7,20}" title="7 to 20 digits, spaces or +">
+            </div>
+
+            <div class="field">
+              <label for="address">Address</label>
+              <textarea id="address" name="address" rows="3" autocomplete="street-address"></textarea>
+            </div>
+
+            <div class="field">
+              <label for="city">City</label>
+              <input type="text" id="city" name="city" autocomplete="address-level2">
+            </div>
+          </fieldset>
+          <fieldset class="card" id="academic">
+            <legend>Professional or academic details</legend>
+
+            <div class="field">
+              <label for="institution">Institution or organization</label>
+              <input type="text" id="institution" name="institution" autocomplete="organization">
+            </div>
+
+            <div class="field">
+              <label for="designation">Designation</label>
+              <input type="text" id="designation" name="designation" autocomplete="organization-title">
+            </div>
+
+            <div class="field">
+              <label for="study-area">Area of study</label>
+              <select id="study-area" name="study-area">
+                <option value="">Choose one</option>
+                <option value="computer-science">Computer science</option>
+                <option value="engineering">Engineering</option>
+                <option value="business">Business</option>
+                <option value="arts">Arts and humanities</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </fieldset>
+          <fieldset class="card" id="interests">
+            <legend>Interests</legend>
+
+            <fieldset class="options">
+              <legend>Areas of interest</legend>
+              <label><input type="checkbox" name="interests" value="technology"> Technology</label>
+              <label><input type="checkbox" name="interests" value="sports"> Sports</label>
+              <label><input type="checkbox" name="interests" value="music"> Music</label>
+              <label><input type="checkbox" name="interests" value="travel"> Travel</label>
+            </fieldset>
+
+            <div class="field">
+              <label for="skills">Skills</label>
+              <input type="text" id="skills" name="skills">
+            </div>
+          </fieldset>
+          <fieldset class="card" id="purpose-section">
+            <legend>Purpose of contact</legend>
+
+            <div class="field">
+              <label for="purpose">Reason (required)</label>
+              <select id="purpose" name="purpose" required>
+                <option value="">Choose one</option>
+                <option value="collaboration">Collaboration</option>
+                <option value="project">Project discussion</option>
+                <option value="networking">Networking</option>
+                <option value="general">General enquiry</option>
+              </select>
+            </div>
+          </fieldset>
+          <fieldset class="card" id="additional">
+            <legend>Additional information</legend>
+
+            <div class="field">
+              <label for="message">Message or introduction</label>
+              <textarea id="message" name="message" rows="5"></textarea>
+            </div>
+          </fieldset>
+
+          <div class="actions">
+            <button class="button" type="submit">Submit</button>
+            <button class="button button--quiet" type="reset">Reset</button>
+          </div>
+        </form>
       </main>
 
       <footer class="footer">
         <p>Front End Lab project</p>
-        <a href="../index.html">Back to profile</a>
+        <a href="https://github.com/IshritRai/discord-clone">Source code</a>
       </footer>
     </div>
   </body>

@@ -1,93 +1,53 @@
-/* Layout and spacing only, no decorative styling. */
-
-.page {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 16px 24px;
-}
-
-.header,
-.footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.header-links {
-  display: flex;
-  gap: 24px;
-}
-
-.page h1,
-.page h2,
-.page p {
-  margin: 0;
-}
-
 .connect-form {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  margin-top: 24px;
+  max-width: 720px;
 }
 
 .connect-form fieldset {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
   min-width: 0;
   margin: 0;
-  padding: 16px;
 }
 
-.field {
-  display: grid;
-  grid-template-columns: 220px 1fr;
+.connect-form .card {
   gap: 16px;
-  align-items: start;
+}
+
+.connect-form legend {
+  padding: 0 8px;
+  font-weight: 700;
+}
+
+.connect-form .field {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 16px;
 }
 
 .connect-form .options {
-  flex-direction: row;
+  display: flex;
   flex-wrap: wrap;
   gap: 8px 24px;
+  padding: 0;
+  border: 0;
+}
+
+.connect-form .options legend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-weight: 600;
 }
 
 .actions {
   display: flex;
-  gap: 16px;
+  gap: 12px;
 }
 
-/* Mobile: labels sit above their fields. */
-@media (max-width: 640px) {
-  .page {
-    padding: 16px;
-  }
-
-  .header {
-    flex-wrap: wrap;
-    gap: 12px 24px;
-  }
-
-  .header-links {
-    flex-wrap: wrap;
-    gap: 8px 24px;
-  }
-
-  .header-links a {
-    display: inline-block;
-    padding: 8px 0;
-  }
-
-  .field {
+/* Labels sit above their fields on small screens. */
+@media (max-width: 1024px) {
+  .connect-form .field {
     grid-template-columns: minmax(0, 1fr);
-    gap: 8px;
+    gap: 6px;
   }
-}
-
-.page h2 + p {
-  margin-top: 8px;
 }

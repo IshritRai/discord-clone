@@ -1,36 +1,15 @@
-body {
-  display: flex;
-}
-
-h1 {
-  margin: 0;
-  font-size: 1rem;
-}
-
-.login-page {
-  justify-content: center;
+.login {
   align-items: center;
+  justify-content: center;
 }
 
 .login-box {
-  width: 320px;
-  padding: 24px;
-  border: 1px solid black;
+  width: 100%;
+  max-width: 380px;
 }
 
 .login-box form {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  margin-top: 16px;
-}
-
-.login-box input,
-.login-box button {
-  padding: 8px;
-}
-
-/* Keep the box inside narrow screens. */
-.login-box {
-  max-width: calc(100% - 32px);
+  gap: 16px;
 }
