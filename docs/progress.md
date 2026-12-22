@@ -49,3 +49,23 @@ Branch: `feature/exp2-semantic-html`
 Two `div` elements remain. They only group content for grid and flexbox, so no semantic element fits them.
 
 The existing layout rules are unchanged. Screenshot: [exp2-semantic-html.png](screenshots/exp2-semantic-html.png) (`554fa90`).
+
+## Experiment 3: form with semantic elements
+
+Branch: `feature/exp3-connect-form`
+
+| Manual instruction | Where | Commits |
+| --- | --- | --- |
+| 1. Separate form page | [connect.html](../pages/connect.html) | `6f2004a`, `768c89f` |
+| 2 to 4. Personal details | Fieldset with legend | `43ba847` |
+| 2 to 4. Contact information | Fieldset with legend | `96ea4c3` |
+| 2 to 4. Academic details | Fieldset with legend | `34356da` |
+| 2 to 4. Interests | Fieldset with legend | `b33eaa2` |
+| 2 to 4. Purpose of contact | Fieldset with legend | `5dd72cb` |
+| 2 to 4. Additional information | Fieldset with legend | `d0761e6` |
+| 5. Input, select, textarea, radio and checkbox | Used across the fieldsets | `43ba847` to `d0761e6` |
+| 6. Labels | Every field has a label | `43ba847` to `d0761e6` |
+| 7. Layout-only CSS | [connect.css](../assets/css/connect.css) | `5c1eca2`, `435789f` |
+| 8. Submit and Reset | Buttons and [thanks.html](../pages/thanks.html) | `d0761e6`, `fa5ddad` |
+
+Screenshot: [exp3-connect-form.png](screenshots/exp3-connect-form.png) (`9061ba0`)

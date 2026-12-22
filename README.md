@@ -11,7 +11,7 @@ Open `index.html` in a browser. No installation is needed.
 ```text
 .
 ├── index.html      Profile page
-├── pages/          Chat and login pages
+├── pages/          Chat, connect and login pages
 ├── assets/         Stylesheets and images
 └── docs/           Wireframes, screenshots and progress
 ```
@@ -22,7 +22,7 @@ Open `index.html` in a browser. No installation is needed.
 | --- | --- | --- |
 | 1 | Personal website with HTML and basic CSS | Complete |
 | 2 | Semantic HTML | Complete |
-| 3 | HTML form | Planned |
+| 3 | HTML form | Complete |
 | 4 | Responsive design | Planned |
 | 5 | Dashboard with Flexbox and Grid | Planned |
 
