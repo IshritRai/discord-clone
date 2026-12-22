@@ -83,3 +83,19 @@ Branch: `feature/exp4-responsive`
 | 7 and 8. No overflow, tested | All pages checked in Chromium from 320px to 1280px wide | `bb5ebc7` |
 
 Screenshots: [profile, mobile](screenshots/exp4-profile-mobile.png), [profile, tablet](screenshots/exp4-profile-tablet.png), [form, mobile](screenshots/exp4-connect-mobile.png), [chat, mobile](screenshots/exp4-chat-mobile.png)
+
+## Experiment 5: dashboard with Flexbox and Grid
+
+Branch: `feature/exp5-dashboard`
+
+| Manual instruction | Where | Commits |
+| --- | --- | --- |
+| 1. Dashboard page | [dashboard.html](../pages/dashboard.html) | `335adf9`, `3556216` |
+| 2. Header, navigation, sidebar, main content | Page areas | `335adf9`, `e44e0a1` |
+| 3. Flexbox for menus and headers | [dashboard.css](../assets/css/dashboard.css) | `943dfe1` |
+| 4. Grid for cards, statistics and sections | [dashboard.css](../assets/css/dashboard.css) | `178c536`, `913026d` |
+| 5. Dashboard components | Statistics, profile summary, activity, notifications, projects | `f300ca3`, `8c04514`, `ade925a`, `7ef1a6e`, `ff0f279` |
+| 6. Flexbox and grid properties | [dashboard.css](../assets/css/dashboard.css) | `943dfe1`, `913026d` |
+| 7. Responsive | Breakpoints at 1024px and 640px | `412ad2b`, `29156f3` |
+
+Screenshots: [desktop](screenshots/exp5-dashboard-desktop.png), [tablet](screenshots/exp5-dashboard-tablet.png), [mobile](screenshots/exp5-dashboard-mobile.png) (`bb28015`)

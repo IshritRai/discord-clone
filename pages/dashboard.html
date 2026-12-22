@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Hubbub</title>
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <h1>Hubbub</h1>
+        <nav class="header-links" aria-label="Pages">
+          <a href="../index.html">Profile</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="chat.html">Chat</a>
+          <a href="connect.html">Connect</a>
+          <a href="login.html">Log in</a>
+        </nav>
+      </header>
+
+      <nav class="sidebar" aria-label="Dashboard sections">
+        <h2>Sections</h2>
+        <ul>
+          <li><a href="#statistics">Statistics</a></li>
+          <li><a href="#summary">Profile summary</a></li>
+          <li><a href="#activity">Activity</a></li>
+          <li><a href="#notifications">Notifications</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+      </nav>
+
+      <main class="content">
+        <div>
+          <h2>Dashboard</h2>
+          <p>All names and figures on this page are sample data.</p>
+        </div>
+
+        <section id="statistics" aria-labelledby="statistics-heading">
+          <h3 id="statistics-heading">Statistics</h3>
+          <dl class="stats">
+            <div class="stat">
+              <dt>Posts</dt>
+              <dd>3</dd>
+            </div>
+            <div class="stat">
+              <dt>Projects</dt>
+              <dd>4</dd>
+            </div>
+            <div class="stat">
+              <dt>Messages</dt>
+              <dd>28</dd>
+            </div>
+            <div class="stat">
+              <dt>Connections</dt>
+              <dd>12</dd>
+            </div>
+          </dl>
+        </section>
+
+        <div class="cards">
+          <section class="card" id="summary" aria-labelledby="summary-heading">
+            <h3 id="summary-heading">Profile summary</h3>
+            <div class="summary">
+              <img src="../assets/images/avatar-placeholder.svg" alt="Placeholder profile picture" width="64" height="64">
+              <div>
+                <p>Your Name</p>
+                <p>Student, Your College</p>
+                <p><a href="../index.html">View profile</a></p>
+              </div>
+            </div>
+          </section>
+          <section class="card" id="activity" aria-labelledby="activity-heading">
+            <h3 id="activity-heading">Activity overview</h3>
+            <ul class="rows">
+              <li><span>Published a post</span> <span>Today</span></li>
+              <li><span>Updated the bio</span> <span>Yesterday</span></li>
+              <li><span>Joined the Code space</span> <span>3 days ago</span></li>
+            </ul>
+          </section>
+          <section class="card" id="notifications" aria-labelledby="notifications-heading">
+            <h3 id="notifications-heading">Notifications</h3>
+            <ul class="rows">
+              <li><span>New message in the Study space</span> <a href="chat.html">Open chat</a></li>
+              <li><span>New connection request</span> <a href="connect.html">Open form</a></li>
+            </ul>
+          </section>
+          <section class="card" id="projects" aria-labelledby="projects-heading">
+            <h3 id="projects-heading">Projects</h3>
+            <ul class="rows">
+              <li><span>Personal website</span> <span>In progress</span></li>
+              <li><span>Study planner</span> <span>Planned</span></li>
+              <li><span>Notes app</span> <span>Planned</span></li>
+              <li><span>Quiz page</span> <span>Done</span></li>
+            </ul>
+          </section>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <p>Front End Lab project</p>
+        <a href="../index.html">Back to profile</a>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -11,7 +11,7 @@ Open `index.html` in a browser. No installation is needed.
 ```text
 .
 ├── index.html      Profile page
-├── pages/          Chat, connect and login pages
+├── pages/          Dashboard, chat, connect and login pages
 ├── assets/         Stylesheets and images
 └── docs/           Wireframes, screenshots and progress
 ```
@@ -24,6 +24,6 @@ Open `index.html` in a browser. No installation is needed.
 | 2 | Semantic HTML | Complete |
 | 3 | HTML form | Complete |
 | 4 | Responsive design | Complete |
-| 5 | Dashboard with Flexbox and Grid | Planned |
+| 5 | Dashboard with Flexbox and Grid | Complete |
 
 The commits for each experiment are listed in [docs/progress.md](docs/progress.md).
