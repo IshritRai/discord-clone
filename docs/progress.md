@@ -102,6 +102,29 @@ Branch: `feature/exp5-dashboard`
 
 Screenshots: [desktop](screenshots/exp5-dashboard-desktop.png), [tablet](screenshots/exp5-dashboard-tablet.png), [mobile](screenshots/exp5-dashboard-mobile.png) (`bb28015`)
 
+## Experiment 6: client-side form validation with JavaScript
+
+Branch: `feature/exp6-form-validation`
+
+This is the only experiment that uses JavaScript. The script is [connect.js](../assets/js/connect.js), and only the connect page loads it.
+
+| Manual instruction | Where | Commits |
+| --- | --- | --- |
+| 1. Use the Experiment 3 form | [connect.html](../pages/connect.html) | |
+| 2. Mandatory name, email and phone | Phone made required. Name, email, phone and reason are checked for empty values | `dd4b3c2`, `cfc3fa7` |
+| 3. Email format | Regular expression: text, `@`, domain, dot, ending of at least two letters | `9ad9962` |
+| 4. Phone digits | Exactly 10 digits, allowing spaces, hyphens and `+91` | `d634144` |
+| 5. Password fields | The connect form has no password field, so this does not apply | |
+| 6. Error messages | A message under each field, with a red border and `aria-invalid` | `29896b9`, `cfc3fa7` |
+| 7. Success message | Thanks the visitor by name, then empties the form | `7593963` |
+| 8. Events and DOM, no reload | `submit`, `blur`, `input` and `reset` listeners; `preventDefault()` keeps the page from reloading; messages are written with `textContent` | `cfc3fa7`, `7593963`, `ba45165` |
+
+The browser's own pop-up checks are turned off by the script (`form.noValidate = true`), so the `required` attributes still protect the form if JavaScript is off.
+
+Tested in headless Chrome: an empty form, wrong and correct email addresses and phone numbers, the success message, Reset, and the layout at 375px, 768px and 1280px with messages showing.
+
+Screenshots: [errors, desktop](screenshots/exp6-errors-desktop.png), [errors, mobile](screenshots/exp6-errors-mobile.png), [success](screenshots/exp6-success.png) (`c692709`)
+
 ## Final version
 
 The version submitted for Experiments 1 to 5, with layout-only CSS, is commit [`77c0e05`](https://github.com/IshritRai/discord-clone/tree/77c0e053499d142df15c451df5dee33732bb6313).

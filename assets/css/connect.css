@@ -22,7 +22,7 @@
 .connect-form .field {
   display: grid;
   grid-template-columns: 200px minmax(0, 1fr);
-  gap: 16px;
+  gap: 6px 16px;
 }
 
 .connect-form .options {
@@ -44,10 +44,37 @@
   gap: 12px;
 }
 
+/* Messages written by connect.js. They stay hidden while empty. */
+.error:empty,
+.success:empty {
+  display: none;
+}
+
+.connect-form .error {
+  grid-column: 2;
+  color: var(--danger);
+  font-size: 0.875rem;
+}
+
+.connect-form [aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.success {
+  padding: 12px 16px;
+  border: 1px solid var(--pine);
+  border-radius: 6px;
+  background: var(--pine-soft);
+  font-weight: 600;
+}
+
 /* Labels sit above their fields on small screens. */
 @media (max-width: 1024px) {
   .connect-form .field {
     grid-template-columns: minmax(0, 1fr);
-    gap: 6px;
+  }
+
+  .connect-form .error {
+    grid-column: auto;
   }
 }
