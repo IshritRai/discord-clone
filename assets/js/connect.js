@@ -113,6 +113,24 @@ form.addEventListener('submit', function (event) {
     'This site has no server, so nothing was sent.';
 });
 
+// Check each field as soon as the visitor leaves it ("blur"),
+// and check again while they type to fix a field marked invalid.
+for (const id in checks) {
+  const field = document.getElementById(id);
+
+  field.addEventListener('blur', function () {
+    if (field.value.trim() !== '') {
+      validate(field);
+    }
+  });
+
+  field.addEventListener('input', function () {
+    if (field.getAttribute('aria-invalid') === 'true') {
+      validate(field);
+    }
+  });
+}
+
 // The Reset button also removes every message.
 form.addEventListener('reset', function () {
   success.textContent = '';
