@@ -55,13 +55,13 @@
         </ul>
       </nav>
 
-      <nav class="sidebar" aria-label="Dashboard sections">
-        <h2>Sections</h2>
+      <nav class="sidebar" aria-label="On this page">
+        <h2>On this page</h2>
         <ul>
           <li><a href="#statistics">Statistics</a></li>
           <li><a href="#summary">Profile summary</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#activity">Activity</a></li>
+          <li><a href="#activity">Activity overview</a></li>
           <li><a href="#notifications">Notifications</a></li>
         </ul>
       </nav>
@@ -75,7 +75,8 @@
           </div>
         </header>
 
-        <section id="statistics" aria-label="Statistics">
+        <section class="group" id="statistics" aria-labelledby="statistics-heading">
+          <h2 id="statistics-heading">Statistics</h2>
           <dl class="stats">
             <div class="card stat">
               <dt>Projects</dt>
@@ -112,8 +113,8 @@
           <section class="card" id="projects" aria-labelledby="projects-heading">
             <h2 id="projects-heading">Projects</h2>
             <ul class="rows">
-              <li><a href="https://github.com/IshritRai/StochastiQ">StochastiQ</a> <span>Complete</span></li>
-              <li><a href="https://github.com/IshritRai/delta-cure">delta-cure</a> <span>In progress</span></li>
+              <li><a href="https://github.com/IshritRai/StochastiQ">StochastiQ</a> <span class="status">Complete</span></li>
+              <li><a href="https://github.com/IshritRai/delta-cure">delta-cure</a> <span class="status status--active">In progress</span></li>
             </ul>
           </section>
 
