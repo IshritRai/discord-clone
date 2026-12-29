@@ -46,6 +46,12 @@ function checkPhone(value) {
   if (value === '') {
     return 'Please enter your phone number.';
   }
+
+  // Allow spaces, hyphens and the +91 country code, then count what is left.
+  const digits = value.replace(/[\s-]/g, '').replace(/^\+91/, '');
+  if (!/^[0-9]{10}$/.test(digits)) {
+    return 'Enter a 10-digit phone number, for example 98765 43210.';
+  }
   return '';
 }
 
