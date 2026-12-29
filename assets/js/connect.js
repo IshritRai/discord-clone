@@ -32,6 +32,13 @@ function checkEmail(value) {
   if (value === '') {
     return 'Please enter your email address.';
   }
+
+  // Some text, an @, a domain name, a dot and an ending such as com or in.
+  // [^\s@]+ means "one or more characters that are not a space or @".
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  if (!emailPattern.test(value)) {
+    return 'Enter an email address like name@example.com.';
+  }
   return '';
 }
 
