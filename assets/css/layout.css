@@ -67,7 +67,10 @@
 }
 
 .rail a {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
   padding: 10px 8px;
   border-radius: var(--radius);
   color: #e3eee9;
