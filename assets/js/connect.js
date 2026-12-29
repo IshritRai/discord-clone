@@ -1,6 +1,7 @@
 // Experiment 6: checks the connect form in the browser before it is sent.
 
 const form = document.querySelector('.connect-form');
+const success = document.getElementById('form-success');
 
 // Turn off the browser's own pop-up messages so this script can show its own.
 form.noValidate = true;
@@ -88,6 +89,7 @@ form.addEventListener('submit', function (event) {
   // Stay on this page instead of sending the form.
   event.preventDefault();
 
+  success.textContent = '';
   let firstInvalid = null;
 
   for (const id in checks) {
@@ -100,5 +102,21 @@ form.addEventListener('submit', function (event) {
   // Move the cursor to the first field that needs fixing.
   if (firstInvalid !== null) {
     firstInvalid.focus();
+    return;
+  }
+
+  // Every check passed: thank the visitor by name and empty the form.
+  // The name is saved first because reset() empties the field.
+  const name = document.getElementById('full-name').value.trim();
+  form.reset();
+  success.textContent = 'Thank you, ' + name + '. Your details are valid. ' +
+    'This site has no server, so nothing was sent.';
+});
+
+// The Reset button also removes every message.
+form.addEventListener('reset', function () {
+  success.textContent = '';
+  for (const id in checks) {
+    clearError(document.getElementById(id));
   }
 });
