@@ -1,11 +1,6 @@
-.login {
-  align-items: center;
-  justify-content: center;
-}
-
 .login-box {
   width: 100%;
-  max-width: 380px;
+  max-width: 420px;
 }
 
 .login-box form {

@@ -109,3 +109,25 @@
   stroke-width: 2;
   stroke-linejoin: round;
 }
+
+/* Opens every page: icon, page name and what the page is for. */
+.page-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.page-head p {
+  color: var(--muted);
+}
+
+.page-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius);
+  background: var(--marigold);
+  color: var(--pine);
+}
