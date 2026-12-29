@@ -106,6 +106,6 @@ Screenshots: [desktop](screenshots/exp5-dashboard-desktop.png), [tablet](screens
 
 The version submitted for Experiments 1 to 5, with layout-only CSS, is commit [`77c0e05`](https://github.com/IshritRai/discord-clone/tree/77c0e053499d142df15c451df5dee33732bb6313).
 
-The visual design was added afterwards on `feature/site-design`. Every page now shares one frame, and the profile, dashboard, chat and form link to each other.
+The visual design was added afterwards on `feature/site-design` and `feature/clear-identity`. Every page now shares one frame, and the profile, dashboard, chat and form link to each other.
 
 Screenshots: [profile](screenshots/final-profile.png), [profile, mobile](screenshots/final-profile-mobile.png), [dashboard](screenshots/final-dashboard.png), [chat](screenshots/final-chat.png), [connect](screenshots/final-connect.png)

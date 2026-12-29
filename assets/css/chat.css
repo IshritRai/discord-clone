@@ -53,3 +53,11 @@
   font-size: 0.875rem;
   font-weight: 700;
 }
+
+/* Mark the open channel in the sidebar. */
+.app:has(#homework:target) .sidebar a[href="#homework"],
+.app:has(#projects:target) .sidebar a[href="#projects"],
+.app:not(:has(#homework:target, #projects:target)) .sidebar a[href="#general"] {
+  background: var(--pine-soft);
+  font-weight: 700;
+}

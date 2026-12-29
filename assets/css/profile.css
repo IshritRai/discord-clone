@@ -4,6 +4,11 @@
   gap: 24px;
 }
 
+.profile h2 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
 .profile p {
   margin-top: 8px;
 }
